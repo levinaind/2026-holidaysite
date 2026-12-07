@@ -35,7 +35,7 @@ html.locked,html.locked body{overflow:hidden;height:100%}
 .split .bot{transform:translateY(104%)}
 #rib{position:absolute;inset:0;width:100%;height:100%;z-index:2;transition:opacity .35s}
 .bar{position:absolute;z-index:3;top:0;left:0;right:0;display:flex;align-items:center;padding:20px max(4vw,16px);pointer-events:none;transition:opacity .3s}
-.logo{display:block;width:40px;height:40px}
+.logo{display:block;width:40px;height:40px;object-fit:contain}
 .hint{position:absolute;z-index:3;left:50%;transform:translateX(-50%);bottom:calc(22px + env(safe-area-inset-bottom));width:max-content;max-width:calc(100% - 32px);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:8px 14px;padding:6px;color:var(--pink);font-size:15px;background:rgba(22,22,22,.78);border:1px solid rgba(245,208,207,.18);border-radius:999px;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);box-shadow:0 12px 40px rgba(0,0,0,.45);transition:opacity .3s}
 .hint p{margin:0}
 .hint button{font:700 15px/1 Manrope,sans-serif;color:var(--ink);background:var(--coral);border:0;border-radius:999px;padding:0 18px;min-height:44px;cursor:pointer}
@@ -180,7 +180,7 @@ body.site{background:#FCFCFC}
   <div class="half bot"><div class="paper"></div></div>
   <canvas id="rib" aria-hidden="true"></canvas>
   <div class="bar">
-    <svg class="logo" viewBox="0 0 44 44" role="img" aria-label="Levina logo"><path d="M4 14c0-6 4-9 9-9s8 4 9 8c3-1 8 0 9 5 2 8-2 21-14 21C7 39 4 31 4 24z" fill="#FF6B6B"/><circle cx="35" cy="9" r="6" fill="#FF6B6B"/></svg>
+    <img class="logo" src="img/logo.png" alt="Levina logo" width="184" height="177">
   </div>
   <div class="pullhint" id="ph" aria-hidden="true"><svg viewBox="0 0 34 26" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M32 22C22 22 12 17 4 6"/><path d="M3 13 4 6l7 1"/></svg><span>Pull to unwrap</span></div>
   <div class="hint">
@@ -191,7 +191,7 @@ body.site{background:#FCFCFC}
 <div id="portfolio" inert>
   <section class="hero" aria-labelledby="hero-h">
     <header class="nav" id="nav">
-      <a href="#portfolio" aria-label="Levina Indrawan, home"><svg class="logo" viewBox="0 0 44 43" aria-hidden="true"><defs><linearGradient id="lg2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFA7A3"/><stop offset="1" stop-color="#FF6B6B"/></linearGradient></defs><path d="M3 15a11 11 0 0 1 22 0v5h7a10 10 0 0 1 0 20H7a4 4 0 0 1-4-4z" fill="url(#lg2)"/><circle cx="34.5" cy="10" r="7.5" fill="#FF6B6B"/></svg></a>
+      <a href="#portfolio" aria-label="Levina Indrawan, home"><img class="logo" src="img/logo.png" alt="" width="184" height="177"></a>
       <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="navlist" aria-label="Menu"><svg viewBox="0 0 24 24"><path d="M4 18h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2zm0-5h16a1 1 0 0 0 0-2H4a1 1 0 0 0 0 2zM3 7a1 1 0 0 0 1 1h16a1 1 0 0 0 0-2H4a1 1 0 0 0-1 1z"/></svg></button>
       <nav aria-label="Main"><ul id="navlist">
         <li><a class="l" href="#work"><span>Work</span><span aria-hidden="true">Work</span></a></li>
